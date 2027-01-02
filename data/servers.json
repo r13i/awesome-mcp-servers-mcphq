@@ -50472,6 +50472,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Short Video Analytics",
+    "url": "https://github.com/batumcakar-code/short-video-analytics-mcp",
+    "description": "Analyze supplied short videos, retention graphs and post metrics for audience drop-offs, editing patterns and channel benchmarks.",
+    "category": "data-analytics-and-bi",
+    "language": "Python",
+    "provider": "batumcakar",
+    "tags": [
+      "video-analytics",
+      "youtube",
+      "instagram",
+      "remote"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/batumcakar-code/short-video-analytics-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com?tools=batumcakar/youtube-video-dna-analyzer,batumcakar/video-competitor-intelligence,batumcakar/viral-video-outlier-finder,batumcakar/video-hook-checker,batumcakar/reels-retention-analyzer"
+    },
+    "auth": [
+      "oauth"
+    ]
+  },
+  {
     "name": "Indaga AI",
     "url": "https://indaga.ai/connect",
     "description": "Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report.",

@@ -43936,6 +43936,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Signal Desk",
+    "url": "https://github.com/huntercarver24/signal-desk",
+    "description": "Hosted MCP server with 19 tools paid per call in USDC on Base via x402: file hosting, page publishing, document reading, AI pictures and edits, HTML to PDF or PNG, video clips, web page capture, webhook inboxes, callbacks and trend feeds.",
+    "category": "filesystems-and-documents",
+    "language": "TypeScript",
+    "provider": "Signal Desk",
+    "tags": [
+      "x402",
+      "file-hosting",
+      "html-to-pdf",
+      "video",
+      "remote"
+    ],
+    "repository": "https://github.com/huntercarver24/signal-desk",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://x402-mcp.huntercarver24.workers.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Coronium Mobile Proxies",
     "url": "https://www.coronium.io/for-ai-agents",
     "description": "Official MCP server for Coronium dedicated 4G/5G mobile proxy lines: list proxies with HTTP and SOCKS5 settings, test, rotate and replace a line, compare live plans and stock, quote renewals and open support tickets.",

@@ -209,6 +209,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Mirvio Cloud Video & Audio Tools",
+        "backing": "vendor"
+      },
+      {
         "name": "MyHandReading Palmistry",
         "backing": "vendor"
       },
@@ -334,6 +338,10 @@
       },
       {
         "name": "SupaSEO MCP",
+        "backing": "vendor"
+      },
+      {
+        "name": "SwipeHarbor",
         "backing": "vendor"
       },
       {

@@ -6229,6 +6229,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Mirvio Cloud Video & Audio Tools",
+    "url": "https://mirvio.ai/mcp",
+    "description": "Hosted MCP server with 8 tools for 9 cloud video/audio ad production operations (reframe, compress, metadata, creative mesh, audio mesh, frame extraction, joins) plus canonical paid video ad specs.",
+    "category": "utilities-and-examples",
+    "language": "TypeScript",
+    "provider": "Media Atlas",
+    "tags": [
+      "video-editing",
+      "audio",
+      "marketing",
+      "ad-specs",
+      "media"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Media-Atlas-Team/mirvio-mcp",
+    "license": "proprietary",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mirvio.ai/api/mcp"
+    }
+  },
+  {
     "name": "Libellule ECO \u2014 Audit Pr\u00e9sence IA",
     "url": "https://github.com/kallok-code/libellule-mcp",
     "description": "Audits a public website's AI-search readiness (GEO/AEO): reads the page HTML, robots.txt, llms.txt and sitemap.xml, scores 20 checks out of 100 and returns the evidence for each check.",
@@ -20045,6 +20073,35 @@
       "paas"
     ],
     "backing": "vendor"
+  },
+  {
+    "name": "SwipeHarbor",
+    "url": "https://swipeharbor.com/mcp",
+    "description": "Hosted MCP server with 13 tools for searching 1M+ live direct-response ads across 13 networks (AppLovin/Axon, Meta, YouTube, NewsBreak, 8 Native feeds, Rumble), landing funnels, and 4-network spoken transcripts.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Media Atlas",
+    "tags": [
+      "ad-intelligence",
+      "marketing",
+      "analytics",
+      "direct-response",
+      "mcp-server"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/Media-Atlas-Team/swipeharbor-mcp",
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth",
+      "api-key"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://swipeharbor.com/mcp"
+    }
   },
   {
     "name": "NoviCheck",

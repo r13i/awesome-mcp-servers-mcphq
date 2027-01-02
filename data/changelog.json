@@ -381,6 +381,10 @@
         "backing": "vendor"
       },
       {
+        "name": "WikiVectors",
+        "backing": "vendor"
+      },
+      {
         "name": "WorldMoney Board",
         "backing": "vendor"
       },

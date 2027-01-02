@@ -193,6 +193,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Liebreich EU Compliance & XRechnung MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "LinkPreflight",
         "backing": "vendor"
       },

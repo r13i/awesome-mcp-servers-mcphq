@@ -28612,6 +28612,40 @@
     "backing": "vendor"
   },
   {
+    "name": "Liebreich EU Compliance & XRechnung MCP",
+    "url": "https://liebreichsoftware.com/agents/",
+    "description": "14 read-only zero-storage EU compliance MCP tools: KoSIT v1.6.3 XRechnung 3.0.2 & ZUGFeRD 2.3 validation, 26 EN 16931 auto-fix rules, EU VAT/VIES, GLEIF LEI, and GDPR audits.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "Liebreich Software",
+    "tags": [
+      "e-invoicing",
+      "xrechnung",
+      "zugferd",
+      "eu-compliance",
+      "gdpr"
+    ],
+    "repository": "https://github.com/Liebreich-Software/liebreich-mcp-compliance",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http",
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "liebreich-mcp-compliance"
+    },
+    "endpoints": {
+      "streamableHttp": "https://liebreichsoftware.com/api/v1/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "vimplement Data & GovCon MCP Toolkit",
     "url": "https://github.com/bergvictor/vimplement-mcp-toolkit",
     "description": "Hosted Apify MCP toolkit for CISA KEV and NVD CVE data, SEC EDGAR filings, OpenFDA, the Federal Register, SAM.gov, USASpending, EU TED tenders, and Norway Brreg.",

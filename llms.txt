@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2053 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2054 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -2013,6 +2013,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [genealogy-mcp](https://github.com/igormel81/genealogy-mcp): Family history research with 79 archives and databases, name variants, historical calendars, evidence checks, GEDCOM audit, and archive-request drafts. Runs locally without API keys or network requests. (Python)
 - [GenesisCore Astrology](https://github.com/AETHER-CORE1219/genesis-astro-mcp): Remote MCP server for Western (tropical) and Vedic (sidereal, Lahiri) astrology calculations: signs, nakshatra, ascendant, retrogrades and ingresses. (Other)
 - [Genogram Symbols (GenogramAI)](https://genogramai.com/mcp): Hosted, read-only reference for standard genogram notation: meanings, drawing rules and SVGs for 177 symbols (people, partner, child and emotional relationship lines, medical shading), with tools to look up, search and explain them. (TypeScript, vendor)
+- [GetIt Download](https://getit.itera102.cloud/en/docs/agents/): Hosted MCP server that saves public video and audio you own or have permission to keep as MP4 or M4A, with quota checks and job tracking. (TypeScript, vendor)
 - [GrooveSheet](https://www.groovesheet.net/developers/docs): Search GrooveSheet's library of AI transcriptions for songs and get sheet music, MIDI, isolated stems, PDF and Guitar Pro links. (Other, vendor)
 - [Hàbil](https://github.com/bartomeuagusti-prog/habil-api): Remote MCP server for public holidays, business-day maths and business-hours SLA deadlines in 250 countries and 70+ market calendars, plus Spanish legal deadlines. (JavaScript, vendor)
 - [Headshot Photo Check](https://www.profilfoto-ki.de/mcp/): Checks the technical quality of a profile or job-application photo (resolution, crop, format; brightness, contrast, sharpness when pixels are analysed) and returns a score and prioritised tips. (TypeScript, vendor)

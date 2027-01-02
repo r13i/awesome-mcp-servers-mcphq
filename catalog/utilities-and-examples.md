@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-137 servers.
+138 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -100,6 +100,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `astrology` `astronomy` `vedic` `calendar`
 - **<a href="https://genogramai.com/mcp" target="_blank" rel="noopener noreferrer">Genogram Symbols (GenogramAI)</a>** `Vendor` `TypeScript` — Hosted, read-only reference for standard genogram notation: meanings, drawing rules and SVGs for 177 symbols (people, partner, child and emotional relationship lines, medical shading), with tools to look up, search and explain them.  
   `genogram` `family-therapy` `social-work` `symbols` `remote`
+- **<a href="https://getit.itera102.cloud/en/docs/agents/" target="_blank" rel="noopener noreferrer">GetIt Download</a>** `Vendor` `TypeScript` — Hosted MCP server that saves public video and audio you own or have permission to keep as MP4 or M4A, with quota checks and job tracking.  
+  `video` `audio` `media` `remote`
 - **<a href="https://www.groovesheet.net/developers/docs" target="_blank" rel="noopener noreferrer">GrooveSheet</a>** `Vendor` `Other` — Search GrooveSheet's library of AI transcriptions for songs and get sheet music, MIDI, isolated stems, PDF and Guitar Pro links. (<a href="https://github.com/groovesheet/groovesheet-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `music` `sheet-music` `midi` `stems` `remote`
 - **<a href="https://github.com/bartomeuagusti-prog/habil-api" target="_blank" rel="noopener noreferrer">Hàbil</a>** `Vendor` `JavaScript` — Remote MCP server for public holidays, business-day maths and business-hours SLA deadlines in 250 countries and 70+ market calendars, plus Spanish legal deadlines.  

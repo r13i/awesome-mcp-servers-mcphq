@@ -125,6 +125,10 @@
         "backing": "vendor"
       },
       {
+        "name": "GetIt Download",
+        "backing": "vendor"
+      },
+      {
         "name": "Grades.com Reviews MCP",
         "backing": "vendor"
       },

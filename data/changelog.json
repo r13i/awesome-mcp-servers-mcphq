@@ -209,6 +209,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MatchWire",
+        "backing": "vendor"
+      },
+      {
         "name": "Mirabase",
         "backing": "vendor"
       },

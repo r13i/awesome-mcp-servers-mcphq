@@ -4,7 +4,7 @@
 
 Secrets, vulnerability scanning, authentication, and security operations.
 
-91 servers.
+92 servers.
 
 - **<a href="https://www.1password.dev/environments/mcp-server" target="_blank" rel="noopener noreferrer">1Password MCP Server</a>** `Vendor` `Other` — Official 1Password server for Developer Environments, secret names, and local .env mounts.  
   `secrets` `passwords` `vault`
@@ -88,6 +88,8 @@ Secrets, vulnerability scanning, authentication, and security operations.
   `sandbox` `microvm` `code-execution` `zero-trust` `agents`
 - **<a href="https://linkpreflight.dev" target="_blank" rel="noopener noreferrer">LinkPreflight</a>** `Vendor` `TypeScript` — Checks whether a URL is safe, live, and what it is before an agent clicks, cites, or fetches it: HTTP status, redirects, dead or parked domains, phishing flags, content type, and llms.txt. (<a href="https://github.com/linkpreflight/linkpreflight" target="_blank" rel="noopener noreferrer">source</a>)  
   `security` `url-check` `phishing` `links` `remote`
+- **<a href="https://litmiq.com/mcp" target="_blank" rel="noopener noreferrer">Litmiq MCP Security Server</a>** `Vendor` `Other` — Remote MCP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score, an A+ to F grade and scorecard links. (<a href="https://github.com/litmiq/mcp-security-server" target="_blank" rel="noopener noreferrer">source</a>)  
+  `security` `mcp-security` `static-analysis` `ai-agents` `remote`
 - **<a href="https://lodestarstamp.com" target="_blank" rel="noopener noreferrer">Lodestar Stamp</a>** `Vendor` `TypeScript` — Agent trust layer: a dated receipt on a named entity. REST lookup plus MCP discovery card. We attest; we do not approve the booking.  
   `trust` `receipts` `agents` `security`
 - **<a href="https://marioradar.com/docs" target="_blank" rel="noopener noreferrer">Mario Radar</a>** `Vendor` `Python` — Checks package versions for known flaws and malicious releases, sorts the updates to take first, and reports recent security alerts for an online service. (<a href="https://github.com/SimplibotAI/mario-plugin" target="_blank" rel="noopener noreferrer">source</a>)  

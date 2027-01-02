@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2079 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2080 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -21056,6 +21056,23 @@ Checks whether a URL is safe, live, and what it is before an agent clicks, cites
 - Transport: streamable-http
 - Auth: none
 - Streamable HTTP endpoint: https://linkpreflight.dev/mcp
+
+### Litmiq MCP Security Server
+
+Remote MCP server that runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score, an A+ to F grade and scorecard links.
+
+- URL: https://litmiq.com/mcp
+- Language: Other
+- Provider: Litmiq
+- Backing: vendor
+- Tags: security, mcp-security, static-analysis, ai-agents, remote
+- Category: Security and Identity
+- Repository: https://github.com/litmiq/mcp-security-server
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Streamable HTTP endpoint: https://litmiq.com/api/mcp
 
 ### Lodestar Stamp
 

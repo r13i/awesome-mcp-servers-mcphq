@@ -193,6 +193,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Litmiq MCP Security Server",
+        "backing": "vendor"
+      },
+      {
         "name": "Lobu",
         "backing": "vendor"
       },

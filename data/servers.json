@@ -15762,6 +15762,34 @@
     "backing": "vendor"
   },
   {
+    "name": "LinkPreflight",
+    "url": "https://linkpreflight.dev",
+    "description": "Checks whether a URL is safe, live, and what it is before an agent clicks, cites, or fetches it: HTTP status, redirects, dead or parked domains, phishing flags, content type, and llms.txt.",
+    "category": "security-and-identity",
+    "language": "TypeScript",
+    "provider": "LinkPreflight",
+    "tags": [
+      "security",
+      "url-check",
+      "phishing",
+      "links",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/linkpreflight/linkpreflight",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://linkpreflight.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Lizard MCP",
     "url": "https://github.com/lizard-build/lizard-mcp",
     "description": "Deploy and manage apps and databases, read logs and run code in Lizard Sandboxes (Firecracker microVMs) on Lizard (lizard.build); hosted at https://lizard.build/mcp with OAuth or an API key.",

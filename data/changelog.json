@@ -109,6 +109,10 @@
         "backing": "vendor"
       },
       {
+        "name": "LinkPreflight",
+        "backing": "vendor"
+      },
+      {
         "name": "Lobu",
         "backing": "vendor"
       },

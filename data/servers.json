@@ -4106,6 +4106,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Bump.fm Artist Audio & Rig Tools MCP",
+    "url": "https://tools.bump.fm/mcp",
+    "description": "All 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI, and hardware DSP tools from tools.bump.fm over Streamable HTTP MCP.",
+    "category": "utilities-and-examples",
+    "language": "Other",
+    "provider": "Bump.fm",
+    "tags": [
+      "audio",
+      "music",
+      "mastering",
+      "dsp",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://tools.bump.fm/api/mcp"
+    },
+    "auth": [
+      "oauth",
+      "api-key"
+    ]
+  },
+  {
     "name": "fitlog-mcp",
     "url": "https://github.com/hahahahahahahahah6/fitlog-mcp",
     "description": "Self-hosted MCP server that gives Alexa+ a memory for your training: log sets by voice, track personal records, and get workout plans.",

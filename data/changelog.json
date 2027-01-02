@@ -125,6 +125,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FreeTheAI",
+        "backing": "vendor"
+      },
+      {
         "name": "GetIt Download",
         "backing": "vendor"
       },

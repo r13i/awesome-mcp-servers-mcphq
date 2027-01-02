@@ -5325,6 +5325,31 @@
     "backing": "vendor"
   },
   {
+    "name": "FreeTheAI",
+    "url": "https://docs.freetheai.org/api/mcp",
+    "description": "Compare live AI model prices across independent providers, list monthly plans, and quote request costs. Read only.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Other",
+    "provider": "FreeTheAI",
+    "tags": [
+      "llm",
+      "pricing",
+      "models",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.freetheai.org/public"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Kooperativa.io",
     "url": "https://github.com/kooperativa-team/kooperativa-mcp",
     "description": "People and company data from Kooperativa.io: enrich and search profiles, hiring signals, job changes, headcount by seniority and webhook monitors.",

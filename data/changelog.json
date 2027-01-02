@@ -293,6 +293,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Radar MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "RapidAgree",
         "backing": "vendor"
       },

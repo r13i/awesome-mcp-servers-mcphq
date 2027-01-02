@@ -24461,6 +24461,33 @@
     "license": "MIT"
   },
   {
+    "name": "Radar MCP",
+    "url": "https://github.com/RadarDexHQ/radar-mcp",
+    "description": "Read-only token safety scans, deployer forensics, same-ticker checks and market feeds across 62 chains.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "Radar",
+    "tags": [
+      "crypto",
+      "dex",
+      "solana",
+      "token-safety"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/RadarDexHQ/radar-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://radarscreener.xyz/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Tianji Ziwei MCP",
     "url": "https://github.com/xuejinwei97/tianji-ziwei-skill",
     "description": "Deterministic 3-layer Ziwei Doushu (Natal \u00d7 Decadal \u00d7 Yearly) lunisolar charts with China 1986\u20131991 DST warnings and Tianji Yangzhai 64-hexagram lookup.",

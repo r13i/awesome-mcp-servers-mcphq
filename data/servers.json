@@ -13293,6 +13293,34 @@
     "backing": "vendor"
   },
   {
+    "name": "Verifeed SkillGuard",
+    "url": "https://github.com/formtracklabs/verifeed-apify-integrations",
+    "description": "Static pre-install security scanner for AI agent skills (SKILL.md), MCP servers, and GitHub repositories, with PASS, WARN, or FAIL verdicts.",
+    "category": "security-and-identity",
+    "language": "Other",
+    "provider": "Verifeed Studio",
+    "tags": [
+      "security",
+      "static-analysis",
+      "agent-skills",
+      "mcp",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/formtracklabs/verifeed-apify-integrations",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.apify.com/?tools=verifeed/verified-contact-extractor,verifeed/claim-receipt,verifeed/skill-supply-chain-guard"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "mem0 MCP Server",
     "url": "https://docs.mem0.ai/platform/mem0-mcp",
     "description": "Hosted persistent memory layer for personalized agent interactions.",

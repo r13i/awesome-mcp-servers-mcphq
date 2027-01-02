@@ -333,6 +333,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Verifeed SkillGuard",
+        "backing": "vendor"
+      },
+      {
         "name": "Veselo AI",
         "backing": "vendor"
       },

@@ -20868,6 +20868,35 @@
     "backing": "community"
   },
   {
+    "name": "GrindFree Agent Security",
+    "url": "https://github.com/ronin93/grindfree-agent-security",
+    "description": "Pay-per-call agent security and crypto address screening over x402 (USDC on Base): prompt-injection screening, shell/SQL command safety, memory and output-leak checks, safe web and document reading, EVM address and OFAC screening.",
+    "category": "security-and-identity",
+    "language": "JavaScript",
+    "provider": "GrindFree",
+    "tags": [
+      "agent-security",
+      "prompt-injection",
+      "guardrails",
+      "x402",
+      "crypto"
+    ],
+    "repository": "https://github.com/ronin93/grindfree-agent-security",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@grindfree/agent-security-mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "NKS Rybbit MCP",
     "url": "https://github.com/nks-hub/rybbit-mcp",
     "description": "Query Rybbit analytics stats, sessions, events, errors, funnels and goals, and create or configure sites, authenticating with an API key or with email and password.",

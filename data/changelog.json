@@ -109,6 +109,10 @@
         "backing": "vendor"
       },
       {
+        "name": "GrindFree Agent Security",
+        "backing": "vendor"
+      },
+      {
         "name": "HARD",
         "backing": "vendor"
       },

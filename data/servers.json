@@ -43762,6 +43762,33 @@
     "backing": "vendor"
   },
   {
+    "name": "AskSERP",
+    "url": "https://askserp.com/docs",
+    "description": "Hosted server for your Google Search Console, Google Analytics 4 and Bing Webmaster data, with URL inspection, PageSpeed checks and sitemap/URL submission on request; 15 free lookups, then a one-time payment.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "AskSERP",
+    "tags": [
+      "seo",
+      "google-search-console",
+      "analytics",
+      "remote",
+      "oauth"
+    ],
+    "license": "proprietary",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.askserp.com/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Signal8",
     "url": "https://signal8.ai/mcp",
     "description": "Read-only SEC filing data and market data for US-listed companies: dilution snapshots, insider and institutional ownership, congressional trades, FEC campaign finance, float, short interest and trading halts.",

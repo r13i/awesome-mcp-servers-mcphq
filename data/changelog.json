@@ -29,6 +29,10 @@
         "backing": "vendor"
       },
       {
+        "name": "AskSERP",
+        "backing": "vendor"
+      },
+      {
         "name": "Attify",
         "backing": "vendor"
       },

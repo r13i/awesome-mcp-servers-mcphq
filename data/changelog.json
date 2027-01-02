@@ -233,6 +233,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Spam I Am",
+        "backing": "vendor"
+      },
+      {
         "name": "Spotify Data",
         "backing": "vendor"
       },

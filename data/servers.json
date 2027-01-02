@@ -36543,6 +36543,32 @@
     "backing": "community"
   },
   {
+    "name": "Blazly MCP",
+    "url": "https://docs.blazly.ai/docs/blazly/mcp-tools",
+    "description": "Hosted MCP server for Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility in Google AI Overview, ChatGPT, Claude, Gemini and Grok, brand sentiment, blog writing and publishing; needs a Blazly API key.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Blazly",
+    "tags": [
+      "seo",
+      "geo",
+      "ai-visibility",
+      "content",
+      "remote"
+    ],
+    "backing": "vendor",
+    "endpoints": {
+      "streamableHttp": "https://app.blazly.ai/mcp"
+    },
+    "repository": "https://github.com/Blazly/Blazly-cursor-plugin",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "iotaudit",
     "url": "https://github.com/emirmrkaljevic/iotaudit",
     "description": "Local CLI and MCP server that audits IoT and smart-home devices on your own LAN: destinations, encryption, public DNS, DNS-over-TLS and DNS-over-HTTPS.",

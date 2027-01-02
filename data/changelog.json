@@ -49,6 +49,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Blazly MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Browser.lol",
         "backing": "vendor"
       },

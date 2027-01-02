@@ -125,6 +125,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FanLine Wire",
+        "backing": "vendor"
+      },
+      {
         "name": "FeedMCP",
         "backing": "vendor"
       },

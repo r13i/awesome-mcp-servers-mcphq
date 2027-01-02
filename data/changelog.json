@@ -217,6 +217,10 @@
         "backing": "vendor"
       },
       {
+        "name": "MCP Doctor",
+        "backing": "vendor"
+      },
+      {
         "name": "Mirabase",
         "backing": "vendor"
       },

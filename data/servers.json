@@ -12816,6 +12816,35 @@
     "backing": "community"
   },
   {
+    "name": "MCP Doctor",
+    "url": "https://github.com/chaladshop/mcp-doctor",
+    "description": "Audit MCP server handshakes, measure stdio latency, validate tool JSON schemas, and check Glama and secret-hygiene readiness locally or over Streamable HTTP.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Chaladshop",
+    "tags": [
+      "mcp",
+      "testing",
+      "benchmark",
+      "schema-validation",
+      "security"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/chaladshop/mcp-doctor",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "auth": [
+      "none"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.chaladshop.store/mcp/doctor"
+    }
+  },
+  {
     "name": "MCP Server Templates",
     "url": "https://github.com/Data-Everything/mcp-server-templates",
     "description": "Unified MCP platform connecting many apps behind one interface.",

@@ -6,11 +6,11 @@ Weekly notes for protocol and vendor servers added to the catalog, and for every
 
 2026-12-28 to 2027-01-03
 
-Added 0 protocol and 81 vendor servers. Removed 1.
+Added 0 protocol and 82 vendor servers. Removed 1.
 
 ### New vendor servers
 
-81 vendor servers: Alertadata, Allgas, Amply, Ascendant Chart, Attify, AuthFix, B2B Influencers, Backify, BaZi Brief MCP, BIMproxy, Bitpont, Browser.lol, BrowserGPT Agent by Nova (CIVAI), Cape, Chargezen MCP, CheckDomainRating.com, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, CXRove, Datapipe, DataPorium, FeedMCP, FetchDelta, Firecrawl, Firmowid, Grades.com Reviews MCP, GrindFree Agent Security, HARD, Hitet, JevModel MCP, Levea AI Video Editor, LinkPreflight, Lobu, Maestro B2B Ad Library, Mario Radar, Marly Studio, Mirabase, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Olbi, Open Medical Reasoning MCP, Owbase, Panawe, Pileby, PSLScore MCP Server, QuickAds, RefinKit, ReplyNodes, ReviewCensus, Riffkit, SafeSlice, SatsForge L402 API, Shopbo, Skinify, SkipCalls, Spam I Am, Spotify Data, SpriteAI MCP Server, StatedPrice, SupaSEO MCP, Switchboard Chat, Taijora BaZi, Tapetide Backtesting, Tickwire for MetaTrader, TournamentStudio, TraceKeel, TranscriptFetch, Ukraine Freelance Talent, UpWill, Vehicle Imagery, Velio Labs FIX Validator, Veselo AI, VfxSmith, VisualMade, WhatsApp Data API, WorldMoney Board, ZecBlock
+82 vendor servers: Alertadata, Allgas, Amply, Ascendant Chart, Attify, AuthFix, B2B Influencers, Backify, BaZi Brief MCP, BIMproxy, Bitpont, Browser.lol, BrowserGPT Agent by Nova (CIVAI), Cape, Chargezen MCP, CheckDomainRating.com, CipherHouse x402 Payer Classifier, Code Interpreter Agent by Nova (CIVAI), Comando1 ERP, CPA Brain, CXRove, Datapipe, DataPorium, FeedMCP, FetchDelta, Firecrawl, Firmowid, Grades.com Reviews MCP, GrindFree Agent Security, HARD, Hitet, JevModel MCP, Levea AI Video Editor, LinkPreflight, Lobu, Maestro B2B Ad Library, Mario Radar, Marly Studio, Mirabase, MyHandReading Palmistry, Nano Banana MCP by Ace Data Cloud, NeoMundi Measurement MCP, Offhand MCP, Olbi, Open Medical Reasoning MCP, Owbase, Panawe, Pileby, PSLScore MCP Server, QuickAds, RefinKit, ReplyNodes, ReviewCensus, Riffkit, SafeSlice, SameQuery, SatsForge L402 API, Shopbo, Skinify, SkipCalls, Spam I Am, Spotify Data, SpriteAI MCP Server, StatedPrice, SupaSEO MCP, Switchboard Chat, Taijora BaZi, Tapetide Backtesting, Tickwire for MetaTrader, TournamentStudio, TraceKeel, TranscriptFetch, Ukraine Freelance Talent, UpWill, Vehicle Imagery, Velio Labs FIX Validator, Veselo AI, VfxSmith, VisualMade, WhatsApp Data API, WorldMoney Board, ZecBlock
 
 ### Removals
 

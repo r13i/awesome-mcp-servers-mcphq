@@ -225,6 +225,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SameQuery",
+        "backing": "vendor"
+      },
+      {
         "name": "SatsForge L402 API",
         "backing": "vendor"
       },

@@ -313,6 +313,10 @@
         "backing": "vendor"
       },
       {
+        "name": "rstream",
+        "backing": "vendor"
+      },
+      {
         "name": "SaaSLister",
         "backing": "vendor"
       },

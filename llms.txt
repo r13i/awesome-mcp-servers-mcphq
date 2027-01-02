@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2089 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2090 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -2011,6 +2011,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Arteon Tools](https://arteontools.com/ai-assistants): Hosted read-only server that converts units, counts words, scores readability, checks WCAG contrast and converts colors and Roman numerals. (TypeScript, vendor)
 - [Ascendant Chart](https://ascendantchart.com/connect?utm_source=mcphq&utm_medium=directory): Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography. (Other, vendor)
 - [AskingFate](https://askingfate.com/mcp-integration): Deterministic Western, Vedic (Lahiri), Chinese BaZi (true solar time), and Thai Suriyayat astrology charts on a NASA JPL DE440s ephemeris plus 78-card Rider-Waite tarot, synastry, and auspicious calendars. (Other, vendor)
+- [Atlavoy](https://atlavoy.com/for-agents): Zero-auth Remote MCP server & Node.js Stdio bridge for Southeast Asia snorkeling, PADI/AIDA diving, 4K underwater shoots, 12-month monsoon visibility, transparent USD/EUR/THB quotes & mixed-group boat plans. (JavaScript, vendor)
 - [AudioSmith](https://actnow.dev/audiosmith): Local Apple Silicon (MLX) macOS app and built-in MCP server for text-to-speech, voice cloning, multi-speaker stories, audiobooks, dubbing, and transcription. (Go)
 - [BaZi Brief MCP](https://github.com/bazibrief/bazi-brief-mcp): Calculates traditional Four Pillars (BaZi) charts corrected to true solar time using longitude, the equation of time and historical IANA time-zone/DST rules, and compares clock-time and corrected pillars. (TypeScript, vendor)
 - [Bigger vs Measurements](https://biggervs.com/.well-known/mcp.json): Search real-world dimensions, read the original measurement source and scope, or compare two objects using published data. (TypeScript, vendor)

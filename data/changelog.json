@@ -33,6 +33,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Atlavoy",
+        "backing": "vendor"
+      },
+      {
         "name": "Attify",
         "backing": "vendor"
       },

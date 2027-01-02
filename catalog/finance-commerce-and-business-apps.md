@@ -28,7 +28,7 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `advertising` `google-ads` `meta-ads` `marketing`
 - **<a href="https://github.com/mesmerlord/admakeai-mcp" target="_blank" rel="noopener noreferrer">AdMakeAI</a>** `Vendor` `TypeScript` — Hosted MCP server for AdMakeAI: generate Meta and TikTok ad images and UGC-style video ads, pull competitors' live Meta Ad Library ads, and draft and report on Meta campaigns.  
   `advertising` `ad-creative` `meta-ads` `remote` `oauth`
-- **<a href="https://aethel.pro/mcp" target="_blank" rel="noopener noreferrer">Aethel</a>** `Vendor` `JavaScript` — What 42 companies' own pages say about their AI and video interviews, each fact with its source page and the day it was read. Read-only; no sign-in.  
+- **<a href="https://aethel.pro/mcp" target="_blank" rel="noopener noreferrer">Aethel</a>** `Vendor` `JavaScript` — Turns a job and up to three questions into a link to a filled-in first-interview form for whoever is hiring, and answers what 140 companies' own pages say about their AI and video interviews. Read-only; no sign-in.  
   `interviews` `jobs` `hiring` `read-only` `remote`
 - **<a href="https://github.com/nuanu-ai/agent-payment-node" target="_blank" rel="noopener noreferrer">Agent Payment Node</a>** `Vendor` `TypeScript` — Local CLI and stdio MCP payment tools for AI agents on macOS Apple Silicon, with foreground human approval for signing.  
   `payments` `agent-payments` `local-stdio` `macos`

@@ -221,6 +221,10 @@
         "backing": "vendor"
       },
       {
+        "name": "RapidAgree",
+        "backing": "vendor"
+      },
+      {
         "name": "RefinKit",
         "backing": "vendor"
       },

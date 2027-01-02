@@ -8041,6 +8041,34 @@
     "backing": "vendor"
   },
   {
+    "name": "SwapRoute MCP",
+    "url": "https://botshelfvampire.com/swaproute/",
+    "description": "Non-custodial SwapRoute MCP and CLI. Verified live swaps: EVM 7 networks, Across USDC on 5 networks, and fixed bidirectional Solana, Sui and Aptos swaps. No KYC. Flat 0.25% fee.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "JavaScript",
+    "provider": "SwapRoute",
+    "tags": [
+      "crypto",
+      "swap",
+      "non-custodial",
+      "no-kyc"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/BotShelfVampire/swaproute-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "github:BotShelfVampire/swaproute-mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Cape",
     "url": "https://cape.so/docs/remote-mcp",
     "description": "Read and edit HTML and CSS design frames remotely while Cape is open on an awake Mac signed in to the same account.",

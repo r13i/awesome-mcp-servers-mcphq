@@ -357,6 +357,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Superaligned",
+        "backing": "vendor"
+      },
+      {
         "name": "SwipeHarbor",
         "backing": "vendor"
       },

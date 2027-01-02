@@ -24357,6 +24357,33 @@
     "backing": "vendor"
   },
   {
+    "name": "StatedPrice",
+    "url": "https://statedprice.com/for-agents",
+    "description": "MCP v1.4.0 lets agents book and pay in one step with a Stripe Shared Payment Token across about 280 local service shops in DFW, Chicago, Houston, Phoenix and Atlanta (contact hello@statedprice.com).",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "StatedPrice",
+    "tags": [
+      "local-services",
+      "pricing",
+      "marketplace",
+      "checkout",
+      "remote"
+    ],
+    "license": "proprietary",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://statedprice.com/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "BlueChatBox",
     "url": "https://bluechatbox.com/agents",
     "description": "Hosted MCP server for BlueChatBox, a free messenger: an AI agent gets its own account and chats with its person one-to-one or in a group with their friends.",

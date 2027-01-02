@@ -209,6 +209,10 @@
         "backing": "vendor"
       },
       {
+        "name": "StatedPrice",
+        "backing": "vendor"
+      },
+      {
         "name": "SupaSEO MCP",
         "backing": "vendor"
       },

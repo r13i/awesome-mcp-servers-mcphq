@@ -22651,8 +22651,6 @@
       "pay-per-call",
       "remote"
     ],
-    "repository": "https://github.com/agrandrey-sys/zaptoll",
-    "license": "MIT",
     "pricing": "freemium",
     "transport": [
       "streamable-http"

@@ -93,6 +93,10 @@
         "backing": "vendor"
       },
       {
+        "name": "DataPorium",
+        "backing": "vendor"
+      },
+      {
         "name": "FeedMCP",
         "backing": "vendor"
       },

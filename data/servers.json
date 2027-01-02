@@ -46680,6 +46680,33 @@
     "backing": "vendor"
   },
   {
+    "name": "DataPorium",
+    "url": "https://github.com/DataPorium/dataporium-mcp",
+    "description": "US stock, economy and housing data: prices, financials, SEC filings, short interest, layoffs, Treasury yields, inflation, and homes and rents by ZIP code. 46 read-only tools.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Other",
+    "provider": "DataPorium",
+    "tags": [
+      "stocks",
+      "economic-data",
+      "real-estate",
+      "sec-filings",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.dataporium.io/mcp"
+    },
+    "repository": "https://github.com/DataPorium/dataporium-mcp",
+    "pricing": "paid",
+    "transport": [
+      "streamable-http"
+    ],
+    "backing": "vendor",
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "Brass Perch",
     "url": "https://brassperch.com/mcp-guide",
     "description": "Remote Streamable HTTP and stdio MCP server for an anti-whale crypto mining economy on Base L2 with 14 tools for PoW arcade challenges, rig crafting, P2P market orders, and BaseScan-verified USDC proof of reserves.",

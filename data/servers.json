@@ -3534,6 +3534,41 @@
     "backing": "vendor"
   },
   {
+    "name": "PoYo",
+    "url": "https://poyo.ai/mcp",
+    "description": "Search image, video, audio, 3D and chat models, check their parameters and prices, then submit and track generation tasks through one PoYo API key.",
+    "category": "ai-agents-and-memory",
+    "language": "TypeScript",
+    "provider": "PoYo",
+    "tags": [
+      "image-generation",
+      "video-generation",
+      "generative-media",
+      "remote"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://api.poyo.ai/mcp"
+    },
+    "repository": "https://github.com/PoyoAPI/poyo-devtools",
+    "license": "MIT",
+    "pricing": "paid",
+    "transport": [
+      "stdio",
+      "streamable-http"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@poyoapi/mcp",
+      "env": {
+        "POYO_API_KEY": "YOUR_API_KEY"
+      }
+    },
+    "auth": [
+      "api-key"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "E2B MCP Server",
     "url": "https://docs.e2b.dev/mcp",
     "description": "Secure cloud sandboxes with a built-in MCP gateway for running code and MCP tools in agent workflows.",

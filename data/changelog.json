@@ -209,6 +209,10 @@
         "backing": "vendor"
       },
       {
+        "name": "PoYo",
+        "backing": "vendor"
+      },
+      {
         "name": "PSLScore MCP Server",
         "backing": "vendor"
       },

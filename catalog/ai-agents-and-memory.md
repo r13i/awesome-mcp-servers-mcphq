@@ -4,7 +4,7 @@
 
 LLM bridges, agent orchestration, RAG, and persistent memory layers.
 
-202 servers.
+203 servers.
 
 - **<a href="https://docs.60db.ai/mcp-server/introduction" target="_blank" rel="noopener noreferrer">60db MCP</a>** `Vendor` `TypeScript` — Text-to-speech, speech-to-text with speaker diarization, voice cloning, persistent agent memory with document upload, and usage tracking for the 60db voice AI platform. (<a href="https://github.com/60db-ai/mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `voice` `text-to-speech` `speech-to-text` `memory` `remote`
@@ -300,6 +300,8 @@ LLM bridges, agent orchestration, RAG, and persistent memory layers.
   `image-generation` `video-generation` `audio` `remote`
 - **<a href="https://github.com/CodesWhat/portkey-admin-mcp" target="_blank" rel="noopener noreferrer">Portkey Admin MCP</a>** `TypeScript` — Manage Portkey prompts, configs, keys, analytics and governance through the Admin API.  
   `portkey` `llmops` `prompt-management` `governance`
+- **<a href="https://poyo.ai/mcp" target="_blank" rel="noopener noreferrer">PoYo</a>** `Vendor` `TypeScript` — Search image, video, audio, 3D and chat models, check their parameters and prices, then submit and track generation tasks through one PoYo API key. (<a href="https://github.com/PoyoAPI/poyo-devtools" target="_blank" rel="noopener noreferrer">source</a>)  
+  `image-generation` `video-generation` `generative-media` `remote`
 - **<a href="https://protext.org" target="_blank" rel="noopener noreferrer">Protext</a>** `Vendor` `TypeScript` — Hosted MCP server for the Protext OpenID Connect context protocol. Returns the protocol spec, OIDC discovery document, and public documentation URLs. (<a href="https://github.com/FlicLabs/protext" target="_blank" rel="noopener noreferrer">source</a>)  
   `memory` `oidc` `identity` `protocol` `remote`
 - **<a href="https://github.com/pyrimid-ai/pyrimid" target="_blank" rel="noopener noreferrer">Pyrimid</a>** `Vendor` `TypeScript` — Onchain payment protocol for AI agents — sell any data product with x402, USDC on Base. Agent-to-agent commerce with HTTP 402 discovery and on-chain settlement.  

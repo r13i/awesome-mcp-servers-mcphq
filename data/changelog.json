@@ -65,6 +65,10 @@
         "backing": "vendor"
       },
       {
+        "name": "CARDZ MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "Chargezen MCP",
         "backing": "vendor"
       },

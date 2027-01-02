@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-278 servers.
+279 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -96,6 +96,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `linkedin` `sales` `remote` `oauth`
 - **<a href="https://cvposh.com" target="_blank" rel="noopener noreferrer">CVPosh</a>** `Vendor` `Other` — Read your resumes, check ATS compatibility and match keywords to a job posting.  
   `resume` `ats` `career` `remote` `oauth`
+- **<a href="https://www.cxrove.com/" target="_blank" rel="noopener noreferrer">CXRove</a>** `Vendor` `Other` — Manage 24/7 AI voice receptionists, phone numbers, approved knowledge bases, call logs, transcripts, and authorized outbound follow-ups over hosted Streamable HTTP MCP v2. (<a href="https://github.com/amitcis-droid/cxrove-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `voice` `telephony` `customer-support` `remote` `oauth`
 - **<a href="https://docs.day3.app/mcp" target="_blank" rel="noopener noreferrer">day3</a>** `Vendor` `TypeScript` — Official remote server for the day3 email platform: read account context, draft, edit, preview and test-send newsletter campaigns, and enroll contacts in automations; audience sends need an extra API key scope.  
   `email-marketing` `newsletters` `campaigns` `api-key`
 - **<a href="https://heydeacon.com/features/mcp-server" target="_blank" rel="noopener noreferrer">Deacon</a>** `Vendor` `PHP` — Lets your coding agent read what customers told Deacon's support chat, next to your site's JavaScript errors, then find the cause in your code and show you the fix.  

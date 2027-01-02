@@ -261,6 +261,10 @@
         "backing": "vendor"
       },
       {
+        "name": "VfxSmith",
+        "backing": "vendor"
+      },
+      {
         "name": "VisualMade",
         "backing": "vendor"
       },

@@ -241,6 +241,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Set to Send",
+        "backing": "vendor"
+      },
+      {
         "name": "Shopbo",
         "backing": "vendor"
       },

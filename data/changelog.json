@@ -113,6 +113,10 @@
         "backing": "vendor"
       },
       {
+        "name": "domains.fun Research",
+        "backing": "vendor"
+      },
+      {
         "name": "FeedMCP",
         "backing": "vendor"
       },

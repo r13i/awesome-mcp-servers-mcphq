@@ -253,6 +253,10 @@
         "backing": "vendor"
       },
       {
+        "name": "SaaSLister",
+        "backing": "vendor"
+      },
+      {
         "name": "SafeSlice",
         "backing": "vendor"
       },

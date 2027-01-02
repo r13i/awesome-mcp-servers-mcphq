@@ -1240,6 +1240,31 @@
     "backing": "community"
   },
   {
+    "name": "SaaSLister",
+    "url": "https://github.com/ninecatlife/saaslister-mcp",
+    "description": "Official hosted MCP server that suggests directories for a website or SaaS, stores its listing text, and tracks submissions and live listings.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Python",
+    "provider": "SaaSLister",
+    "tags": [
+      "directories",
+      "marketing",
+      "saas"
+    ],
+    "repository": "https://github.com/ninecatlife/saaslister-mcp",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://saaslister.co/mcp"
+    },
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Apple Docs 2.0 MCP",
     "url": "https://github.com/mishafyi/Apple-Docs-2.0-MCP",
     "description": "Searches and reads Apple's developer documentation, Human Interface Guidelines and 1,700 WWDC sessions with code, with an offline index of 336,629 pages.",

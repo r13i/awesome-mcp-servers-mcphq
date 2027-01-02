@@ -33003,6 +33003,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Ukraine Freelance Talent",
+    "url": "https://freelancers.in.ua/docs/talent",
+    "description": "Search public profiles of freelancers in Ukraine by task or skill and get typical hourly rates in hryvnia. Read-only.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "TypeScript",
+    "provider": "Freelancers.in.ua",
+    "tags": [
+      "freelance",
+      "hiring",
+      "ukraine",
+      "remote"
+    ],
+    "repository": "https://github.com/webcode-ua/freelancers-in-ua-connector",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://freelancers.in.ua/api/agents/talent/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "agbrowser",
     "url": "https://agbrowser.shveik.dev",
     "description": "Hosted browser sessions for agents: navigate, interact, read pages and take screenshots. Session purchases and extensions use stablecoins over x402 or MPP on Base; browser operations use session credentials.",

@@ -245,6 +245,10 @@
         "backing": "vendor"
       },
       {
+        "name": "R7Lab MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "RapidAgree",
         "backing": "vendor"
       },

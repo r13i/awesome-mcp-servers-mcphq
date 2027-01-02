@@ -229,6 +229,10 @@
         "backing": "vendor"
       },
       {
+        "name": "OddiseusWire",
+        "backing": "vendor"
+      },
+      {
         "name": "Offhand MCP",
         "backing": "vendor"
       },

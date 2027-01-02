@@ -34628,6 +34628,33 @@
     "backing": "vendor"
   },
   {
+    "name": "OddiseusWire",
+    "url": "https://oddiwire.com/docs.html",
+    "description": "Hosted, read-only MCP server for esports odds: live and pre-match prices with no-vig probabilities for League of Legends, CS2, Dota 2, Valorant and more.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "OddiseusWire",
+    "tags": [
+      "esports",
+      "odds",
+      "sports-data",
+      "read-only",
+      "remote"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://oddiwire.com/mcp"
+    },
+    "auth": [
+      "none",
+      "api-key"
+    ]
+  },
+  {
     "name": "MCP Production Kit",
     "url": "https://github.com/A7mdMe/mcp-production-kit",
     "description": "Enterprise TypeScript starter kit for building production MCP servers with dual stdio/SSE transports, SSRF defense, memory store, and Docker support.",

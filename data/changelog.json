@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Olbi",
+        "backing": "vendor"
+      },
+      {
         "name": "Open Medical Reasoning MCP",
         "backing": "vendor"
       },

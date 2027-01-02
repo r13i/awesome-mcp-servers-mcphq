@@ -11732,6 +11732,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Crypto Papi",
+    "url": "https://cryptopapi.dev/en/mcp",
+    "description": "Hosted read-only MCP server for crypto prices: current and historical prices as a median across the exchanges it follows, OHLCV, central-bank FX rates and FIFO/LIFO/HIFO gains.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Java",
+    "provider": "Crypto Papi",
+    "tags": [
+      "crypto",
+      "prices",
+      "market-data",
+      "fx",
+      "remote"
+    ],
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://cryptopapi.dev/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "163 Mail for Codex",
     "url": "https://github.com/terry71666/163-mail-codex",
     "description": "Search and read NetEase 163 Mail on Windows without changing unread flags, with an optional draft and send mode.",

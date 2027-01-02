@@ -105,6 +105,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Crypto Papi",
+        "backing": "vendor"
+      },
+      {
         "name": "CXRove",
         "backing": "vendor"
       },

@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-281 servers.
+282 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -224,6 +224,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `social-media` `scheduling` `publishing` `remote`
 - **<a href="https://help.lemlist.com/en/articles/13728466-set-up-the-lemlist-mcp-server-in-your-llm-client-oauth-or-api-key" target="_blank" rel="noopener noreferrer">lemlist</a>** `Vendor` `TypeScript` — Official hosted lemlist server: run multichannel outreach campaigns, build email and LinkedIn sequences, add and search leads, read campaign stats and check sending-domain deliverability; OAuth or API key. (<a href="https://github.com/l3mpire/lemlist-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
   `sales` `outreach` `cold-email` `linkedin` `remote`
+- **<a href="https://www.lemongraph.dev/docs/mcp/reference" target="_blank" rel="noopener noreferrer">Lemongraph</a>** `Vendor` `TypeScript` — Personal task manager and meeting point for daily priorities and agents: turns conversations into action items with exact quotes and people notes over MCP; OAuth 2.1, free plan available. (<a href="https://github.com/thegeorgekats/lemongraph-plugin" target="_blank" rel="noopener noreferrer">source</a>)  
+  `tasks` `productivity` `agents` `remote` `oauth`
 - **<a href="https://github.com/brajendrak00068/agentic-ai-video-production" target="_blank" rel="noopener noreferrer">Levea AI Video Editor</a>** `Vendor` `TypeScript` — Hosted video editor for AI agents: cuts, captions, vertical reframes, color, motion graphics and MP4 export, with rendered preview frames.  
   `video-editing` `captions` `remote` `oauth`
 - **<a href="https://liliphant.com/" target="_blank" rel="noopener noreferrer">Liliphant</a>** `Vendor` `Other` — Liliphant joins your meetings and remembers the work across all of them. (<a href="https://github.com/walkover-mcp/liliphant" target="_blank" rel="noopener noreferrer">source</a>)  

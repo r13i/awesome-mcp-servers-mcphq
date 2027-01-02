@@ -157,6 +157,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Lemongraph",
+        "backing": "vendor"
+      },
+      {
         "name": "Levea AI Video Editor",
         "backing": "vendor"
       },

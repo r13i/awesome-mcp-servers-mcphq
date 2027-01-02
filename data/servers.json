@@ -45176,6 +45176,33 @@
     ]
   },
   {
+    "name": "Lemongraph",
+    "url": "https://www.lemongraph.dev/docs/mcp/reference",
+    "description": "Personal task manager and meeting point for daily priorities and agents: turns conversations into action items with exact quotes and people notes over MCP; OAuth 2.1, free plan available.",
+    "category": "communication-and-productivity",
+    "language": "TypeScript",
+    "provider": "Lemongraph",
+    "tags": [
+      "tasks",
+      "productivity",
+      "agents",
+      "remote",
+      "oauth"
+    ],
+    "repository": "https://github.com/thegeorgekats/lemongraph-plugin",
+    "endpoints": {
+      "streamableHttp": "https://api.lemongraph.dev/mcp"
+    },
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "cocomem",
     "url": "https://github.com/cocoindex-io/cocomem",
     "description": "Local full-text search over Claude Code, Codex, Gemini CLI, opencode and Cursor session logs: SQLite FTS5 over the logs already on disk, nothing uploaded; CLI and stdio MCP server.",

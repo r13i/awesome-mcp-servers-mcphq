@@ -41,6 +41,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Baywick Property Market",
+        "backing": "vendor"
+      },
+      {
         "name": "BaZi Brief MCP",
         "backing": "vendor"
       },

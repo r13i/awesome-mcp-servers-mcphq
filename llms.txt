@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2059 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2060 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -1131,6 +1131,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [BaroWatch](https://barowatch.com/docs): Free hosted read-only MCP server providing 96-hour barometric pressure-drop velocity telemetry for migraine weather risk windows and local atmospheric alerts. (Other, vendor)
 - [Basedash MCP Server](https://github.com/Basedash/mcp): Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth. (Other, vendor)
 - [BatchData](https://github.com/batchdataco/batchdata-mcp-server): Hosted MCP server for U.S. property data: property search, comps, owner skip tracing, and phone and address verification. OAuth 2.1 or API token. (Other, vendor)
+- [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/): Read-only hosted server for recorded house sales in England and Wales: postcode district comparisons, budget searches and home estimates, with no account or API key. (TypeScript, vendor)
 - [BirdieAPI](https://birdieapi.com): PGA Tour golf since 2001 plus LPGA, LIV, DP World and Korn Ferry: leaderboards, hole-by-hole scores, courses and strokes-versus-field ratings. (JavaScript, vendor)
 - [Blawgy](https://github.com/adamgusky/blawgy-mcp): Hosted SEO blog server that researches keywords, manages the content plan, writes and refreshes articles, reads Search Console traffic, and publishes to WordPress, Shopify, Webflow, Wix, Framer, Ghost or Duda via OAuth or API key. (JavaScript, vendor)
 - [Blazly MCP](https://docs.blazly.ai/docs/blazly/mcp-tools): Hosted MCP server for Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility in Google AI Overview, ChatGPT, Claude, Gemini and Grok, brand sentiment, blog writing and publishing; needs a Blazly API key. (Other, vendor)

@@ -8483,6 +8483,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Baywick Property Market",
+    "url": "https://www.baywick.co.uk/developers/mcp/",
+    "description": "Read-only hosted server for recorded house sales in England and Wales: postcode district comparisons, budget searches and home estimates, with no account or API key.",
+    "category": "data-analytics-and-bi",
+    "language": "TypeScript",
+    "provider": "Baywick",
+    "tags": [
+      "real-estate",
+      "house-prices",
+      "uk",
+      "open-data",
+      "remote"
+    ],
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://www.baywick.co.uk/mcp/"
+    },
+    "auth": [
+      "none"
+    ],
+    "backing": "vendor"
+  },
+  {
     "name": "Picardo",
     "url": "https://picardo.health/docs/claude",
     "description": "Plan your blood work with your assistant. Browse Picardo's panels, from a yearly check-up to fertility, price any of about 1,000 Labcorp tests, and get one link to order them all.",

@@ -4,7 +4,7 @@
 
 Analytics platforms, monitoring, and business intelligence tooling.
 
-286 servers.
+287 servers.
 
 - **<a href="https://github.com/10ml-com/perfume-finder-mcp" target="_blank" rel="noopener noreferrer">10ML Perfume Finder</a>** `Vendor` `Other` — Free perfume knowledge for AI assistants: notes, accords and families for 6,000+ perfumes, similar scents and decant prices. Remote, read-only, no key.  
   `perfume` `fragrance` `reference-data` `remote`
@@ -64,6 +64,8 @@ Analytics platforms, monitoring, and business intelligence tooling.
   `bi` `dashboards` `sql`
 - **<a href="https://github.com/batchdataco/batchdata-mcp-server" target="_blank" rel="noopener noreferrer">BatchData</a>** `Vendor` `Other` — Hosted MCP server for U.S. property data: property search, comps, owner skip tracing, and phone and address verification. OAuth 2.1 or API token.  
   `real-estate` `property-data` `skip-tracing` `remote` `oauth`
+- **<a href="https://www.baywick.co.uk/developers/mcp/" target="_blank" rel="noopener noreferrer">Baywick Property Market</a>** `Vendor` `TypeScript` — Read-only hosted server for recorded house sales in England and Wales: postcode district comparisons, budget searches and home estimates, with no account or API key.  
+  `real-estate` `house-prices` `uk` `open-data` `remote`
 - **<a href="https://birdieapi.com" target="_blank" rel="noopener noreferrer">BirdieAPI</a>** `Vendor` `JavaScript` — PGA Tour golf since 2001 plus LPGA, LIV, DP World and Korn Ferry: leaderboards, hole-by-hole scores, courses and strokes-versus-field ratings. (<a href="https://github.com/noahowsh/birdieapi-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `golf` `pga` `sports` `leaderboards` `remote`
 - **<a href="https://github.com/adamgusky/blawgy-mcp" target="_blank" rel="noopener noreferrer">Blawgy</a>** `Vendor` `JavaScript` — Hosted SEO blog server that researches keywords, manages the content plan, writes and refreshes articles, reads Search Console traffic, and publishes to WordPress, Shopify, Webflow, Wix, Framer, Ghost or Duda via OAuth or API key.  

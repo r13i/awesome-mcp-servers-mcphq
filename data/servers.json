@@ -21669,6 +21669,35 @@
     "backing": "vendor"
   },
   {
+    "name": "DevAtlas",
+    "url": "https://github.com/skdevforge/dev-atlas",
+    "description": "Read-only local repository architecture, dependency graphs, cross-layer tracing, opt-in Git history and change-impact analysis; 27 tools, with the mcp subcommand and an explicit local repository path.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "Community",
+    "tags": [
+      "code-intelligence",
+      "repository",
+      "dependency-graph",
+      "git",
+      "mcp"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/skdevforge/dev-atlas",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "npx",
+      "package": "@skdevforge/devatlas-cli"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "WearableEvents",
     "url": "https://wearableevents.com/apps",
     "description": "Remote MCP server that turns a guest count into an order quantity, price per band and total for custom engraved NFC event wristbands, and matches up to three brand colors to the closest bead materials.",

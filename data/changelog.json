@@ -301,6 +301,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Tronergy: TRON energy and USDT transfers",
+        "backing": "vendor"
+      },
+      {
         "name": "Ukraine Freelance Talent",
         "backing": "vendor"
       },

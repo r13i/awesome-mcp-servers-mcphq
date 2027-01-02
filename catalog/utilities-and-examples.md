@@ -4,7 +4,7 @@
 
 Helpful utilities, templates, and starter servers for learning MCP.
 
-135 servers.
+136 servers.
 
 - **<a href="https://www.npmjs.com/package/@500toolbox/mcp" target="_blank" rel="noopener noreferrer">500Toolbox</a>** `Vendor` `JavaScript` — Hosted MCP server exposing 30 tools for PDF and image processing, file and data conversion, web and SEO checks, text and developer utilities, and calculators.  
   `pdf` `image-processing` `file-conversion` `seo` `calculators`
@@ -200,6 +200,8 @@ Helpful utilities, templates, and starter servers for learning MCP.
   `caffeine` `japanese-tea` `matcha` `open-data` `calculator`
 - **<a href="https://proofscene.com/apps/" target="_blank" rel="noopener noreferrer">Proofscene</a>** `Vendor` `Other` — Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients. (<a href="https://github.com/proofscene/skills" target="_blank" rel="noopener noreferrer">source</a>)  
   `3d` `logo` `design` `proofs` `remote`
+- **<a href="https://pslscore.ai/mcp" target="_blank" rel="noopener noreferrer">PSLScore MCP Server</a>** `Vendor` `JavaScript` — Free, keyless Streamable HTTP MCP server with 8 read-only tools for facial ratio analysis, face shape classification, hairstyle recommendations, and PSL tier lookups. (<a href="https://github.com/pslscore/pslscore-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
+  `face-analysis` `lifestyle` `utilities` `remote`
 - **<a href="https://pugsoda.com/docs/mcp" target="_blank" rel="noopener noreferrer">PugSoda</a>** `Vendor` `TypeScript` — List trending meme templates and search or fetch a template without an API key. (<a href="https://github.com/pugsoda/pugsoda-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `memes` `templates` `images` `remote`
 - **<a href="https://qrdx.dev/docs/developers/mcp" target="_blank" rel="noopener noreferrer">QRdx</a>** `Vendor` `TypeScript` — Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key. (<a href="https://github.com/qrdxinc/qrdx" target="_blank" rel="noopener noreferrer">source</a>)  

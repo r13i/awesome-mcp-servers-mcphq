@@ -11128,6 +11128,33 @@
     "backing": "community"
   },
   {
+    "name": "PSLScore MCP Server",
+    "url": "https://pslscore.ai/mcp",
+    "description": "Free, keyless Streamable HTTP MCP server with 8 read-only tools for facial ratio analysis, face shape classification, hairstyle recommendations, and PSL tier lookups.",
+    "category": "utilities-and-examples",
+    "language": "JavaScript",
+    "provider": "PSLScore",
+    "tags": [
+      "face-analysis",
+      "lifestyle",
+      "utilities",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/pslscore/pslscore-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://pslscore.ai/api/mcp"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "EL7.AI",
     "url": "https://el7.ai/en/mcp",
     "description": "Financial market intelligence for your AI: markets news, economic calendar, 8 central banks, COT positioning, stocks, earnings, gold and oil, with sources and dates; 85 read-only tools, English first with full Arabic support.",

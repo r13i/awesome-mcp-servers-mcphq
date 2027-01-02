@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Hand-curated, link-checked catalog of 2026 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
+> Hand-curated, link-checked catalog of 2027 Model Context Protocol (MCP) servers in 14 categories. Each entry has a URL, description, category, language, provider, tags, and a protocol, vendor, or community backing. Repository, license, pricing, transport, auth, install, and a verified date are included when known. The website, JSON API, and these files are generated from the same data.
 
 MCP is an open protocol that lets AI applications connect to external tools and data through a standardized client-server interface. This catalog lists well-scoped, source-available servers for databases, developer tools, browsers, cloud services, and more. Entries are reviewed for a clear purpose, a public source, and recent or official maintenance. Links are checked on every pull request and weekly.
 
@@ -2038,6 +2038,7 @@ Insert a new entry in the middle of `data/servers.json`, not at the end. Then ru
 - [Pool Care Calculators MCP](https://poolcarecalculators.com/mcp/): Estimate pool salt addition and pool volume from measured readings and user-supplied targets. (TypeScript, vendor)
 - [Prefectures Tea](https://github.com/carrabre/prefectures-tea-mcp): Offline caffeine half-life and bedtime cutoff calculator, Japanese tea brewing guide, kanji tea-label decoder, matcha ratios and MAFF tea production statistics. (JavaScript)
 - [Proofscene](https://proofscene.com/apps/): Remote MCP server that shows any company's logo turning in 3D, finds its logo files as SVG, PNG, PDF or EPS, and explains 3D proofs for print clients. (Other, vendor)
+- [PSLScore MCP Server](https://pslscore.ai/mcp): Free, keyless Streamable HTTP MCP server with 8 read-only tools for facial ratio analysis, face shape classification, hairstyle recommendations, and PSL tier lookups. (JavaScript, vendor)
 - [PugSoda](https://pugsoda.com/docs/mcp): List trending meme templates and search or fetch a template without an API key. (TypeScript, vendor)
 - [QRdx](https://qrdx.dev/docs/developers/mcp): Designs styled QR codes and barcodes, scores how well each design scans, and returns SVG and PNG. Most tools need no account or key. (TypeScript, vendor)
 - [QRX](https://qrx.codes/developers/mcp): Creates artistic, print-ready QR codes from a prompt and a link, checks that each one decodes before returning it, and serves it through a hosted qrx.to short link. (TypeScript, vendor)

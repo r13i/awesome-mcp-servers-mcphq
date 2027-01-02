@@ -161,6 +161,10 @@
         "backing": "vendor"
       },
       {
+        "name": "PSLScore MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "QuickAds",
         "backing": "vendor"
       },

@@ -153,6 +153,10 @@
         "backing": "vendor"
       },
       {
+        "name": "HOF Migration",
+        "backing": "vendor"
+      },
+      {
         "name": "JevModel MCP",
         "backing": "vendor"
       },

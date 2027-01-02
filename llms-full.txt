@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2052 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2053 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -4827,6 +4827,23 @@ Lets an agent use your real, logged-in Chrome through a compact text view of the
 - Transport: stdio
 - Auth: none
 - Install: npx leantab-mcp
+
+### Libellule ECO — Audit Présence IA
+
+Audits a public website's AI-search readiness (GEO/AEO): reads the page HTML, robots.txt, llms.txt and sitemap.xml, scores 20 checks out of 100 and returns the evidence for each check.
+
+- URL: https://github.com/kallok-code/libellule-mcp
+- Language: TypeScript
+- Provider: Libellule ECO
+- Backing: vendor
+- Tags: geo, aeo, seo, audit, remote
+- Category: Browsers, Search, and Web Automation
+- License: MIT
+- Pricing: freemium
+- Transport: streamable-http
+- Auth: none
+- Verified: 2026-12-25
+- Streamable HTTP endpoint: https://kalloktherok1994-libellule-mcp.hf.space/mcp
 
 ### LifeVerse Product Discovery
 

@@ -4,7 +4,7 @@
 
 Browse the web, scrape content, search, and automate browser interactions.
 
-202 servers.
+203 servers.
 
 - **<a href="https://github.com/2captcha/2captcha-mcp" target="_blank" rel="noopener noreferrer">2Captcha MCP</a>** `Vendor` `JavaScript` — Scrape pages past anti-bot protection, parse marketplaces into JSON, automate a browser, and solve CAPTCHAs.  
   `scraping` `web` `browser-automation` `captcha`
@@ -204,6 +204,8 @@ Browse the web, scrape content, search, and automate browser interactions.
   `research` `reddit` `social-media` `search`
 - **<a href="https://github.com/AlexanderEstrella/leantab" target="_blank" rel="noopener noreferrer">LeanTab</a>** `JavaScript` — Lets an agent use your real, logged-in Chrome through a compact text view of the page, including cross-origin iframes; each action returns only what changed. Chrome extension plus local MCP server.  
   `browser` `chrome` `chrome-extension` `iframes` `automation`
+- **<a href="https://github.com/kallok-code/libellule-mcp" target="_blank" rel="noopener noreferrer">Libellule ECO — Audit Présence IA</a>** `Vendor` `TypeScript` — Audits a public website's AI-search readiness (GEO/AEO): reads the page HTML, robots.txt, llms.txt and sitemap.xml, scores 20 checks out of 100 and returns the evidence for each check.  
+  `geo` `aeo` `seo` `audit` `remote`
 - **<a href="https://github.com/lifeversegu/lifeverse-mcp" target="_blank" rel="noopener noreferrer">LifeVerse Product Discovery</a>** `Vendor` `TypeScript` — Discover, search, inspect, and recommend eleven public LifeVerse AI products and interactive experiences through four read-only tools.  
   `product-discovery` `recommendations` `read-only` `remote`
 - **<a href="https://getlinkbunny.com/tools/backlink-placement-checker" target="_blank" rel="noopener noreferrer">LinkBunny Placement Checker</a>** `Vendor` `TypeScript` — Free hosted MCP that fetches one public page and checks it for one expected backlink: anchor text, rel values including nofollow, and the declared canonical. No account or API key.  

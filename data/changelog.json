@@ -149,6 +149,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Libellule ECO — Audit Présence IA",
+        "backing": "vendor"
+      },
+      {
         "name": "LinkPreflight",
         "backing": "vendor"
       },

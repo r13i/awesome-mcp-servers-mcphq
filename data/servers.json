@@ -6121,6 +6121,35 @@
     "backing": "vendor"
   },
   {
+    "name": "Libellule ECO \u2014 Audit Pr\u00e9sence IA",
+    "url": "https://github.com/kallok-code/libellule-mcp",
+    "description": "Audits a public website's AI-search readiness (GEO/AEO): reads the page HTML, robots.txt, llms.txt and sitemap.xml, scores 20 checks out of 100 and returns the evidence for each check.",
+    "category": "browsers-search-and-web-automation",
+    "language": "TypeScript",
+    "provider": "Libellule ECO",
+    "tags": [
+      "geo",
+      "aeo",
+      "seo",
+      "audit",
+      "remote"
+    ],
+    "backing": "vendor",
+    "repository": "https://github.com/kallok-code/libellule-mcp",
+    "license": "MIT",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://kalloktherok1994-libellule-mcp.hf.space/mcp"
+    },
+    "auth": [
+      "none"
+    ],
+    "verified": "2026-12-25"
+  },
+  {
     "name": "Jet Cab AMS",
     "url": "https://www.jetcabams.nl/llms.txt",
     "description": "Remote server for an Amsterdam chauffeur service: list Schiphol transfer routes, tours and cars, get an exact price quote and send a booking request.",

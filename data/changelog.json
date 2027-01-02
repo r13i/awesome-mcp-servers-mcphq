@@ -397,6 +397,10 @@
         "backing": "vendor"
       },
       {
+        "name": "TerryCalls",
+        "backing": "vendor"
+      },
+      {
         "name": "Tickwire for MetaTrader",
         "backing": "vendor"
       },

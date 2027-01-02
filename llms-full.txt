@@ -1,6 +1,6 @@
 # Awesome MCP Servers
 
-> Full Markdown catalog of 2031 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
+> Full Markdown catalog of 2032 hand-curated Model Context Protocol (MCP) servers. A shorter index lives at https://mcphq.org/llms.txt. The same records are published as JSON at https://mcphq.org/api/servers.json.
 
 This file lists every server in the catalog. Descriptions are the catalog's one-sentence summaries, not the upstream README. `Backing: protocol` means the MCP project maintains the server. `Backing: vendor` means the named provider maintains it. `Backing: community` means an independent maintainer. Repository, license, pricing, transport, auth, install, and verified date are included only when the catalog has them. Remote endpoints are included only when the catalog lists an SSE or streamable HTTP URL.
 
@@ -8592,6 +8592,22 @@ Job search workspace exposing 93 tools for job search, ATS resume and cover lett
 - Transport: streamable-http
 - Auth: oauth
 - Streamable HTTP endpoint: https://mcp.careerboom.ai
+
+### Chargezen MCP
+
+Official OAuth 2.1 remote MCP server connecting AI clients to Chargezen One workspace tools, Company Brain context, email/SMS, and Concierge customer operations under live RBAC.
+
+- URL: https://chargezen.com/developers/mcp
+- Language: Ruby
+- Provider: Chargezen
+- Backing: vendor
+- Tags: workspace, email, crm, customer-support, oauth
+- Category: Communication and Productivity
+- Repository: https://github.com/Chargezen/chargezen-mcp-claude-code-starter
+- Pricing: paid
+- Transport: streamable-http
+- Auth: oauth
+- Streamable HTTP endpoint: https://mcp.chargezen.com/mcp
 
 ### chat-export-mcp
 

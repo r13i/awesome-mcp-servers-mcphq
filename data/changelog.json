@@ -61,6 +61,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Chargezen MCP",
+        "backing": "vendor"
+      },
+      {
         "name": "CheckDomainRating.com",
         "backing": "vendor"
       },

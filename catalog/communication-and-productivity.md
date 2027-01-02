@@ -4,7 +4,7 @@
 
 Integrate chat, email, calendars, and team collaboration tools.
 
-277 servers.
+278 servers.
 
 - **<a href="https://github.com/radres/call-me" target="_blank" rel="noopener noreferrer">/call-me</a>** `Python` — Hosted MCP server that rings the user's iPhone, reads the agent's question aloud and returns the spoken answer as text; it can also text. Needs the /call-me iPhone app (paid subscription).  
   `phone-call` `voice` `notifications` `human-in-the-loop` `ios`
@@ -70,6 +70,8 @@ Integrate chat, email, calendars, and team collaboration tools.
   `hiring` `talent` `data` `remote` `oauth`
 - **<a href="https://careerboom.ai/en/us/features/mcp-connect" target="_blank" rel="noopener noreferrer">CareerBoom</a>** `Vendor` `TypeScript` — Job search workspace exposing 93 tools for job search, ATS resume and cover letter tailoring, application tracking, interview calendars, job-search mailbox, and Auto Apply.  
   `career` `job-search` `resume` `productivity` `oauth`
+- **<a href="https://chargezen.com/developers/mcp" target="_blank" rel="noopener noreferrer">Chargezen MCP</a>** `Vendor` `Ruby` — Official OAuth 2.1 remote MCP server connecting AI clients to Chargezen One workspace tools, Company Brain context, email/SMS, and Concierge customer operations under live RBAC. (<a href="https://github.com/Chargezen/chargezen-mcp-claude-code-starter" target="_blank" rel="noopener noreferrer">source</a>)  
+  `workspace` `email` `crm` `customer-support` `oauth`
 - **<a href="https://github.com/martincrescenzo-dotcom/chat-export-mcp" target="_blank" rel="noopener noreferrer">chat-export-mcp</a>** `Python` — Reads local WhatsApp, Telegram, Discord, ChatGPT, Claude, and Claude Code chat exports offline, with search, per-sender stats, and printable HTML transcripts.  
   `whatsapp` `telegram` `discord` `chat-export`
 - **<a href="https://schedule.getchime.co/?utm_source=github_mcpHQ&amp;utm_medium=directory&amp;utm_campaign=scheduler_listings" target="_blank" rel="noopener noreferrer">Chime Scheduler</a>** `Vendor` `Other` — Hosted MCP server that schedules and publishes social posts to 15 networks, including LinkedIn, X, YouTube, Pinterest and Bluesky. Free with no channel limit, except X at 5 cents a post (75 cents with a link).  

@@ -97,6 +97,10 @@
         "backing": "vendor"
       },
       {
+        "name": "FetchDelta",
+        "backing": "vendor"
+      },
+      {
         "name": "Firecrawl",
         "backing": "vendor"
       },

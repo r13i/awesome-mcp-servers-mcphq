@@ -9869,6 +9869,34 @@
     "backing": "community"
   },
   {
+    "name": "bitmath-mcp",
+    "url": "https://github.com/ji1337/bitmath-mcp",
+    "description": "Check byte order, signed integers, PE addresses and struct layouts locally with exact fixed-width arithmetic.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "TypeScript",
+    "provider": "ji1337",
+    "tags": [
+      "reverse-engineering",
+      "binary-analysis",
+      "endianness",
+      "arithmetic"
+    ],
+    "repository": "https://github.com/ji1337/bitmath-mcp",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "auth": [
+      "none"
+    ],
+    "backing": "community",
+    "install": {
+      "command": "npx",
+      "package": "bitmath-mcp"
+    }
+  },
+  {
     "name": "DVERA",
     "url": "https://github.com/SuresoftTechnologies/dvera-plugin",
     "description": "Local MCP server and agent skills that drive Suresoft CT to set up, generate and run C/C++ unit and integration tests; requires a licensed CT installation.",

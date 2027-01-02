@@ -42607,6 +42607,32 @@
     "backing": "vendor"
   },
   {
+    "name": "Verpeak MCP Server",
+    "url": "https://verpeak.com/mcp",
+    "description": "Hosted read-only remote MCP server for AI search visibility KPIs, claim verdicts, competitor comparisons, pricing drift, remediation fix packs, and community leads.",
+    "category": "data-analytics-and-bi",
+    "language": "Other",
+    "provider": "Verpeak",
+    "tags": [
+      "seo",
+      "geo",
+      "ai-search",
+      "analytics",
+      "citations"
+    ],
+    "backing": "vendor",
+    "pricing": "freemium",
+    "transport": [
+      "streamable-http"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://verpeak.com/api/mcp"
+    },
+    "auth": [
+      "api-key"
+    ]
+  },
+  {
     "name": "DunkAPI",
     "url": "https://dunkapi.com",
     "description": "NBA, WNBA and college basketball: play-by-play with shot locations, box scores, ratings and sportsbook odds and player prop history.",

@@ -381,6 +381,10 @@
         "backing": "vendor"
       },
       {
+        "name": "Verpeak MCP Server",
+        "backing": "vendor"
+      },
+      {
         "name": "Veselo AI",
         "backing": "vendor"
       },

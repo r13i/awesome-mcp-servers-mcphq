@@ -4272,6 +4272,35 @@
     "backing": "vendor"
   },
   {
+    "name": "mcp-server-docs-search",
+    "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search",
+    "description": "Search local Markdown docs with BM25 ranking and return matching sections with line numbers, so an agent reads the relevant section instead of a whole page.",
+    "category": "developer-tools-and-code-intelligence",
+    "language": "Python",
+    "provider": "Community",
+    "tags": [
+      "documentation",
+      "markdown",
+      "search",
+      "bm25",
+      "stdio"
+    ],
+    "backing": "community",
+    "repository": "https://github.com/metraflaxtech-png/mcp-server-docs-search",
+    "license": "MIT",
+    "pricing": "free",
+    "transport": [
+      "stdio"
+    ],
+    "install": {
+      "command": "uvx",
+      "package": "git+https://github.com/metraflaxtech-png/mcp-server-docs-search.git"
+    },
+    "auth": [
+      "none"
+    ]
+  },
+  {
     "name": "Gmail MCP Server",
     "url": "https://github.com/GongRzhe/Gmail-MCP-Server",
     "description": "Search, read, and compose Gmail messages from MCP clients.",

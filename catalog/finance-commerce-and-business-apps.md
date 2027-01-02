@@ -4,7 +4,7 @@
 
 Payments, banking, CRM, e-commerce, and business system integrations.
 
-463 servers.
+464 servers.
 
 - **<a href="https://quote.3descu.com/ai-agents/" target="_blank" rel="noopener noreferrer">3Descu 3D Printing Quotes (EU)</a>** `Vendor` `TypeScript` — Instant FDM and SLA 3D printing quotes from an ISO 9001:2015 certified EU factory: list materials, measure an STL or OBJ link and get a price in EUR.  
   `3d-printing` `manufacturing` `quotes` `remote`
@@ -334,6 +334,8 @@ Payments, banking, CRM, e-commerce, and business system integrations.
   `drug-prices` `pharmacy` `healthcare` `discount-card` `multilingual`
 - **<a href="https://finhot.wangdada8208.xyz/api/v1/agent" target="_blank" rel="noopener noreferrer">FinHot</a>** `Vendor` `Other` — Read-only bilingual finance news server covering China and global markets with hot topics, curated items, daily/weekly/monthly briefs, event timelines, search, and story details. (<a href="https://github.com/wangdada8208/finhot-mcp" target="_blank" rel="noopener noreferrer">source</a>)  
   `finance` `market-news` `china` `bilingual` `remote`
+- **<a href="https://mcp.fintel.io" target="_blank" rel="noopener noreferrer">Fintel</a>** `Vendor` `Java` — Stock research data for AI assistants: short interest, insider trades, institutional ownership and 13F holdings, options flow, and analyst estimates.  
+  `market-data` `stock-research` `institutional-ownership`
 - **<a href="https://firmkit.cc/docs" target="_blank" rel="noopener noreferrer">Firmkit</a>** `Vendor` `TypeScript` — Hosted MCP server where your AI starts and runs a company with you: website and app hosting, own domain, company email, Stripe payments, analytics and Git repos. (<a href="https://github.com/janwilmake/openpolsia" target="_blank" rel="noopener noreferrer">source</a>)  
   `business` `hosting` `email` `payments` `remote`
 - **<a href="https://firmowid.pl/pomoc/narzedzia-mcp" target="_blank" rel="noopener noreferrer">Firmowid</a>** `Vendor` `Elixir` — Polish KSeF e-invoicing, bank transfer matching, time tracking and leave management for small companies in Poland. (<a href="https://github.com/Alergeek-Ventures/firmowid" target="_blank" rel="noopener noreferrer">source</a>)  

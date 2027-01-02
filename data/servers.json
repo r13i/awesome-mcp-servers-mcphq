@@ -20090,6 +20090,29 @@
     "backing": "vendor"
   },
   {
+    "name": "Fintel",
+    "url": "https://mcp.fintel.io",
+    "description": "Stock research data for AI assistants: short interest, insider trades, institutional ownership and 13F holdings, options flow, and analyst estimates.",
+    "category": "finance-commerce-and-business-apps",
+    "language": "Java",
+    "provider": "Fintel",
+    "tags": [
+      "market-data",
+      "stock-research",
+      "institutional-ownership"
+    ],
+    "backing": "vendor",
+    "transport": [
+      "streamable-http"
+    ],
+    "auth": [
+      "oauth"
+    ],
+    "endpoints": {
+      "streamableHttp": "https://mcp.fintel.io/mcp"
+    }
+  },
+  {
     "name": "Qdrant MCP Server",
     "url": "https://github.com/qdrant/mcp-server-qdrant",
     "description": "Store and retrieve vectors in Qdrant for RAG workflows.",
